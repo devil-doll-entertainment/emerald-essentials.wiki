@@ -13,6 +13,7 @@ Built on a unified modern multi-loader architecture supporting both **Fabric** a
 | **[[Equipment and Tools\|Equipment-and-Tools]]** | Weapons, mining tools, daggers with stealth backstab synergy, bows, shields, and mystical instruments. |
 | **[[Armor Sets\|Armor-Sets]]** | Emerald & Ruby armor tiers, protection values, toughness, knockback resistance, and trim compatibility. |
 | **[[Magical Flora\|Magical-Flora]]** | 13 magical flowers with soil affinities, passive aura effects, entity interactions, and potion brewing. |
+| **[[Entities and Mobs\|Entities-and-Mobs]]** | Custom animated subterranean creatures, Scuttlers with projectile-deflecting carapaces, and the Emerald Titan boss. |
 | **[[Enchantments\|Enchantments]]** | Custom data-driven enchantments for armor, weapons, and accessories. |
 | **[[Worldgen and Exploration\|Worldgen-and-Exploration]]** | Emerald Caverns biome, underground gem veins, and ancient Amethyst Altars. |
 | **[[Crafting and Recipes\|Crafting-and-Recipes]]** | Recipe trees, blast furnace smelting, gemstone transmutation, and endgame artifacts. |

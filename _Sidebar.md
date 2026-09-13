@@ -4,6 +4,7 @@
 * [[Equipment and Tools|Equipment-and-Tools]]
 * [[Armor Sets|Armor-Sets]]
 * [[Magical Flora|Magical-Flora]]
+* [[Entities and Mobs|Entities-and-Mobs]]
 * [[Enchantments]]
 * [[Worldgen and Exploration|Worldgen-and-Exploration]]
 * [[Crafting and Recipes|Crafting-and-Recipes]]
